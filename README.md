@@ -63,6 +63,7 @@
 
 ## Подсветка синтаксиса и пакеты для редакторов
 
+* [1C Copilot (BSL, AI & MCP)](https://github.com/normahubcc/1c-bsl-ai-copilot) - расширение (MIT) для VS Code / Cursor и автономный MCP-сервер (18 локальных инструментов: аудит ИТС, запросы, СКД, УФ, CFE, YAxUnit, ТЖ, DLP)
 * [1C Syntax Highlight](https://github.com/xDrivenDevelopment/1c-syntax) - поддержка 1С в редакторах Atom, VSC, Sublime
 * [GitLab Syntax Highlight](https://github.com/karnilaev/1c-syntax-for-GitLab) - подсветка синтаксиса 1С для GitLab Server
 * [Vim Syntax Highlight](https://github.com/andreevlex/vim-language-1c-bsl) - поддержка 1С в редакторе Vim
