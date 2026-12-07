@@ -66,6 +66,7 @@
 * [1C Syntax Highlight](https://github.com/xDrivenDevelopment/1c-syntax) - поддержка 1С в редакторах Atom, VSC, Sublime
 * [GitLab Syntax Highlight](https://github.com/karnilaev/1c-syntax-for-GitLab) - подсветка синтаксиса 1С для GitLab Server
 * [Vim Syntax Highlight](https://github.com/andreevlex/vim-language-1c-bsl) - поддержка 1С в редакторе Vim
+* [1C Copilot](https://github.com/normahubcc/1c-bsl-ai-copilot) - расширение для VS Code / Cursor (MIT) с клиентским DLP и локальный MCP-сервер для аудита BSL, запросов, СКД, форм, CFE и ТЖ
 
 ## Внешние компоненты
 
