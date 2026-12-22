@@ -46,6 +46,7 @@
 * [One DT Tools](https://github.com/Infactum/onec_dtools) - python библоитека для работы с бинарными файлами
 * [Консоль запросов + БИТ:Финанс](https://github.com/CryptedSky/QueryConsolePBF) - работа с источниками данных БИТ:Финанс
 * [V8Formats](https://github.com/YPermitin/V8Formats) - Библиотеки на .NET для работы с форматами файлов платформы 1С:Предприятие 8.x
+* [one-c-margin-assistant](https://github.com/k2-predel/one-c-margin-assistant) - расчёт маржи и сверка возвратов по CSV-выгрузкам из 1С в браузере, 14 инструментов для Codex с примерами и тестами.
 
 
 ## DevOps
