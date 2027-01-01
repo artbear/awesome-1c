@@ -17,6 +17,7 @@
 
 ## Примеры интеграций 1C и <что-то>
 
+* [1C Catalog MCP](https://github.com/OpenCatalogLab/onec-catalog-mcp) - MCP-сервер для чтения справочника 1С через OData. Поиск в пределах страницы, демонстрация без базы. MIT. Совместимость с реальной базой пока не проверена.
 * [1C и Slack](https://github.com/pbazeliuk/1C-Slack)
 * [1C и HipChat](https://github.com/pbazeliuk/1C-HipChat)
 * [1C и CropIO](https://github.com/cropio/cropio-1c)
